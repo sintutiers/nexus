@@ -1,6 +1,6 @@
 {
+  "showRibbon": true,
   "cssTheme": "",
   "showViewHeader": true,
-  "accentColor": "#a85cf5",
-  "showRibbon": true
+  "accentColor": "#a85cf5"
 }

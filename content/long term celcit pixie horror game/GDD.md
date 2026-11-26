@@ -110,7 +110,9 @@ see inspirations in: [deans moodboard for huge breakthough project](<./deans moo
 - early: curious, bit lost, tree feels safe
 - middle: paranoid. cant tell whats real, cant tell who lies
 - late: traded away something unrecoverable
-- never: bored from grinding, cheated by fake choice. 
+- never: 
+ 
+ - bored from grinding, cheated by fake choice. 
 	- schoice have consequence, but that should not be explained, it should be felt
 
 ### What Game = NOT
