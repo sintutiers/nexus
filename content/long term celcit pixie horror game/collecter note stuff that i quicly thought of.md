@@ -1,7 +1,7 @@
 ---
 uid: mv4g4i14kxswmyhzj238o
 title: Collecter Note Stuff that I Quicly Thought of
-modified: Sunday, November 15th 2026, 1:15 pm
+modified: Wednesday, December 2nd 2026, 9:25 pm
 created: Monday, November 2nd 2026, 7:08 pm
 ---
 
@@ -46,12 +46,18 @@ created: Monday, November 2nd 2026, 7:08 pm
 11. <https://github.com/endless-sky/endless-sky/wiki/Endless-Sky's-Vision>
 
 
-## open source stuff i can use/take inspiration out of for code improvments
-- https://github.com/InvadingOctopus/comedot
-- https://github.com/Nordsoft91/godot-composition
-- https://github.com/ssube/zombie-game
-- https://codeberg.org/Liblast/liblast-framework
-- https://github.com/MRCalderon3D/everything-game-dev-code/blob/main/docs/templates/technical-design-document.md
-- https://github.com/toilanguyen2910/game-dev-studio/blob/master/skills/architecture/SKILL.md
-- https://github.com/godotengine/godot-demo-projects
-- https://github.com/jphulse/godot-shared-components
+## Open Source Stuff I Can use/take Inspiration out of for Code Improvments
+- <https://github.com/InvadingOctopus/comedot>
+- <https://github.com/Nordsoft91/godot-composition>
+- <https://github.com/ssube/zombie-game>
+- <https://codeberg.org/Liblast/liblast-framework>
+- <https://github.com/MRCalderon3D/everything-game-dev-code/blob/main/docs/templates/technical-design-document.md>
+- <https://github.com/toilanguyen2910/game-dev-studio/blob/master/skills/architecture/SKILL.md>
+- <https://github.com/godotengine/godot-demo-projects>
+- <https://github.com/jphulse/godot-shared-components>
+
+# Mod Loading Support for Ingame via Addons
+<https://github.com/GodotModding/godot-mod-loader>
+<https://github.com/GDPatch/GDPatch>
+<https://github.com/KoBeWi/Godot-Universal-Mod-Manager>
+<https://github.com/libriscv/godot-sandbox>
