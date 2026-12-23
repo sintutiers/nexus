@@ -1,0 +1,11 @@
+filters:
+  and:
+    - file.inFolder("long term celcit pixie horror game/characters")
+views:
+  - type: table
+    name: characters
+    order:
+      - file.name
+      - what
+      - does
+      - where

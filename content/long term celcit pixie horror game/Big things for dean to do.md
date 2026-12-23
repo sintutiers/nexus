@@ -1,7 +1,7 @@
 ---
 uid: 97ukp247hq9sod76iugbz
 title: Big Things for Dean to Do
-modified: Thursday, December 10th 2026, 11:51 am
+modified: Friday, December 11th 2026, 8:14 am
 created: Sunday, October 25th 2026, 9:25 pm
 ---
 
@@ -30,15 +30,7 @@ created: Sunday, October 25th 2026, 9:25 pm
 - [ ] integrate story of tutorial
 - [ ] make full demo level using functions you have!!!!
 
-playtest feedback school
-- way to confusing. better introduction?
-- die to fast, extra buffer for beginning levels?
-- highlight interactable things instead of only a popup with "e"(change per interactable "mode" ? like if moving mouse then hightlight/popup right click or symbol?)
-- increase area of interaction for interactable objects
-- area is to big, make smaller, if to much content then move it out of it. its only introduction level
-- improve the controls/tutorial popup at te beggiing from maaack game template(integrate with the hud on top right of screen?)
-- have a clearer motivation for the player. perhaps needs the [super cool story bible](<./super cool story bible.md>) that mink was supposed to make
-- more flavor, like grass, plants, and some shit like that. placeholder is fine for now
+
 ### References
 [Gameplay moodboard thingie](<./Gameplay moodboard thingie.canvas>)
 
